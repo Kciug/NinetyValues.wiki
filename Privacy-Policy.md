@@ -1,6 +1,8 @@
 # Privacy Policy
 
-Effective Date: 17.06.2025 App Name: 90 Values Developer: Rafał Skrzypczyk
+**Effective Date:** 17.06.2025 
+**App Name:** 90 Values 
+**Developer:** Rafał Skrzypczyk
 
 We respect your privacy. This Privacy Policy outlines our practices regarding the collection, use, and disclosure of your information when you use our mobile application ("App").
 
